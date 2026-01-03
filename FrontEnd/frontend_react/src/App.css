@@ -1,0 +1,105 @@
+
+/* main-body-css */
+/* Container adjustments */
+.home-container {
+  padding-top: 40px;
+  padding-bottom: 40px;
+  background: #f7f9fc; /* subtle background */
+}
+
+/* Hero Card */
+.hero-card {
+  background: linear-gradient(135deg, #c7cfc3a1, #ffffff);
+  border-radius: 20px;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+}
+
+.carousel-img {
+  border-radius: 15px;
+  max-height: 400px;
+  
+}
+
+/* Intro Text */
+.hero-card p.lead {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Initiatives Cards */
+.card.initiative-card {
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card.initiative-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Testimonials */
+.card.testimonial-card {
+  border-radius: 20px;
+  background: #dccfc05f;
+}
+
+/* Events */
+.card.event-card {
+  border-radius: 20px;
+  background: #f1f3f691;
+}
+
+/* CTA Buttons */
+.btn-primary {
+  background: linear-gradient(45deg, #42a5f5, #1e88e5);
+  border: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.btn-success {
+  background: linear-gradient(45deg, #66bb6a, #43a047);
+  border: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.btn-success:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .carousel-img {
+    max-height: 250px;
+  }
+  .hero-card p.lead {
+    font-size: 1rem;
+  }
+}
+
+/* carousel-img */
+.carousel-img {
+  height: 400px;     
+  object-fit: contain;   /* show full image */
+  background: #000;      /* optional: black bars */
+}
+
+
+/* footer-css */
+.footer {
+  font-size: 16px;
+  line-height: 1.8;
+  background-color: #ecedef;
+  color: #333940;
+}
+.footer h4,
+.footer h5 {
+  font-weight: 600;
+}
+.footer a:hover {
+  color: #ffc107 !important; /* gold hover effect */
+}

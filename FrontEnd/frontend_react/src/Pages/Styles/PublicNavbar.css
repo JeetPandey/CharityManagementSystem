@@ -1,0 +1,94 @@
+/* Base navbar styles */
+.custom-navbar {
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  padding: 0.5rem 1rem;
+}
+
+/* Brand styling - more left */
+.brand-left {
+  font-weight: bold;
+  color: #0d6efd !important;
+  font-size: 1.4rem;
+  margin-right: auto;
+}
+
+/* Nav link base */
+.custom-navbar .nav-link {
+  position: relative;
+  color: #333 !important;
+  margin: 0 10px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  padding-bottom: 5px;
+}
+
+/* Underline effect */
+.custom-navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 0%;
+  background-color: #0d6efd;
+  transition: width 0.3s ease-in-out;
+}
+
+/* On hover → expand underline */
+.custom-navbar .nav-link:hover::after {
+  width: 100%;
+}
+
+/* Also change text color slightly */
+.custom-navbar .nav-link:hover {
+  color: #0d6efd !important;
+}
+
+/* Login/logout button for desktop */
+.custom-navbar .btn-login,
+.custom-navbar .btn-logout {
+  background: transparent;
+  color: #0d6efd;
+  border: 2px solid #0d6efd;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  padding: 7px 15px;
+  border-radius: 25px;
+}
+
+/* Hover effect for button */
+.custom-navbar .btn-login:hover,
+.custom-navbar .btn-logout:hover {
+  background: #0d6efd;
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .custom-navbar .navbar-collapse {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 5px;
+  }
+
+  .custom-navbar .nav-link {
+    width: 100%;
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  /* Hide desktop button on mobile */
+  .custom-navbar .btn-login,
+  .custom-navbar .btn-logout {
+    display: none !important;
+  }
+
+  /* Mobile login/logout looks like nav link */
+  .custom-navbar .nav-link.d-lg-none {
+    display: block;
+    font-weight: 500;
+    color: #0d6efd !important;
+  }
+}
